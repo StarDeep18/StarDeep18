@@ -1,175 +1,102 @@
-<div align="center">
+<p><a href="https://deepak-bharathwaj.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Day 1. I’m Deepak. I build AI tools and full-stack apps, and I try to start them today." width="100%">
+</picture></a></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Deepak%20Bharathwaj&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building%20products%20that%20matter%20%7C%20CS%20Undergrad%20%40%20Amrita&descAlignY=62&descSize=16" width="100%"/>
+Computer science student at Amrita Vishwa Vidyapeetham, Chennai, class of 2028. Most recently an AI intern at Unlox Academy.
 
-</div>
+**[Portfolio](https://deepak-bharathwaj.vercel.app)** &nbsp;·&nbsp; **[Résumé](https://deepak-bharathwaj.vercel.app/assets/Deepak_Bharathwaj_Resume.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/deepak-bharathwaj)** &nbsp;·&nbsp; **[Email](mailto:deepaksdb19@gmail.com)**
 
-<div align="center">
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Deepak+Bharathwaj+%F0%9F%91%8B;Full-Stack+Developer+%7C+Problem+Solver;React+%2B+Node+%2B+FastAPI+Enthusiast;51%2B+LeetCode+Problems+Solved;Cybersecurity+Hackathon+Winner+%F0%9F%8F%86" alt="Typing SVG" />
+<h3><a href="https://deepak-bharathwaj.vercel.app/#sideflow"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sideflow-dark.svg">
+  <img src="assets/sideflow-light.svg" alt="SideFlow" width="100%">
+</picture></a></h3>
 
-</div>
+**Day 1** was 12 May 2026. **Day 60** was a rewrite.
 
-<div align="center">
+A Chrome extension that keeps your apps in a sidebar and sorts them into workspaces. Version one opened every app in an iframe, and most big sites refuse to load in one. So I threw out the web view and rebuilt it on the Chrome Tabs API. It never opens the same app twice.
 
-![Profile Views](https://komarev.com/ghpvc/?username=StarDeep18&style=flat-square&color=70a5fd&label=Profile+Views)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-deepak--bharathwaj-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/deepak-bharathwaj)
-[![GitHub](https://img.shields.io/badge/GitHub-StarDeep18-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/StarDeep18)
-[![Email](https://img.shields.io/badge/Email-deepaksdb19%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:deepaksdb19@gmail.com)
+`TypeScript` `React` `Zustand` `Vite` `Manifest V3`
 
-</div>
+[Try it on my site](https://deepak-bharathwaj.vercel.app/#sideflow) &nbsp;·&nbsp; [Source](https://github.com/StarDeep18/SideFlow)
 
----
+<br>
 
-## 🧑‍💻 About Me
+<h3><a href="https://deepak-bharathwaj.vercel.app/#sentinel"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sentinel-dark.svg">
+  <img src="assets/sentinel-light.svg" alt="SentinelAI" width="100%">
+</picture></a></h3>
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+**Day 1** was 16 July 2026, 14:05. There was barely a **day 2**.
 
-```typescript
-const deepak = {
-  name: "Deepak Bharathwaj",
-  location: "Chennai, India 🇮🇳",
-  degree: "B.Tech CSE @ Amrita Vishwa Vidyapeetham (GPA: 8.6)",
+A security operations centre for websites, built with a team at the System Siege hackathon in one 18-hour stretch. A rule engine does the scoring and Gemini only explains the result, so the model can’t invent a number. I designed the architecture and built the core. We also audited our own scanner, found a DNS rebinding hole in it, and patched it that evening.
 
-  stack: [
-    "React.js", "Next.js", "TypeScript",
-    "Node.js", "FastAPI", "PostgreSQL",
-    , "Docker"
-  ],
+`Python` `Streamlit` `Playwright` `Firebase` `Gemini API`
 
-  currentlyExploring: [
-    "System Design & Distributed Systems",
-    "Advanced DSA & Competitive Programming",
-    "AI/ML Integration in Web Apps"
-  ],
+[Deface a page and watch the score](https://deepak-bharathwaj.vercel.app/#sentinel) &nbsp;·&nbsp; [Source](https://github.com/StarDeep18/System-Siege)
 
-  funFact: "I turned WhatsApp Web into a productivity workspace 🚀",
+<br>
 
-  motto: () => "Build. Break. Learn. Repeat.",
-};
-```
+<h3><a href="https://deepak-bharathwaj.vercel.app/#ecosaur"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ecosaur-dark.svg">
+  <img src="assets/ecosaur-light.svg" alt="EcoSaur" width="100%">
+</picture></a></h3>
 
-<br clear="right"/>
+**Day 1** was 12 May 2026. On **day 228** I took the AI out.
 
----
+It checks a packaged food label against your diet and allergies. Version one asked Gemini about every label, and when Gemini failed, the food scored 100. Fixed rules decide now, so the same label always gets the same answer. If it doesn’t know an ingredient, it says so.
 
-## 🛠️ Tech Stack
+`Python` `FastAPI` `Supabase` `Next.js` `React Native` `Docker`
 
-**Languages**
+[Check a packet](https://deepak-bharathwaj.vercel.app/#ecosaur) &nbsp;·&nbsp; Source is private for now
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<br>
 
-**Frontend**
+<h3><a href="https://deepak-bharathwaj.vercel.app/#analyser"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/analyser-dark.svg">
+  <img src="assets/analyser-light.svg" alt="Resume Analyser" width="100%">
+</picture></a></h3>
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+**Day 1** was 8 August 2026. By **day 7** it was scoring me.
 
-**Backend**
+It reads a résumé, scores it against a job and says what’s missing, with the sentence that proves each skill it found. This was the major project of my internship. Hiring? Paste your job description on my site and it will score my résumé, gaps included.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+`Python` `scikit-learn` `Streamlit` `Plotly` `Gemini API`
 
-**Databases**
+[Score my résumé](https://deepak-bharathwaj.vercel.app/#analyser) &nbsp;·&nbsp; [Open the full app](https://resumes-analyzer.streamlit.app/) &nbsp;·&nbsp; [Source](https://github.com/StarDeep18/Resume-Analyser)
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+<br>
 
-**Tools & DevOps**
+## Also started
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+- [**Quantum Vault**](https://github.com/StarDeep18/Quantum-Vault) · A prototype vault that takes its AES-256 key from measurements on a real quantum processor.
+- [**PaperForge**](https://github.com/StarDeep18/PaperForge) · Ask questions across your research papers and get answers with citations. FastAPI, LangChain, ChromaDB.
+- [**ChatSeek**](https://github.com/StarDeep18/ChatSeek) · A sidebar that searches your ChatGPT conversations. SideFlow grew out of it.
 
----
+## On the record
 
+- **AI intern, Unlox Academy.** Three months in 2026. Six small AI apps and one big one.
+- **3rd place, Kyberastra.** A cybersecurity hackathon. Our agentic AI entry won ₹5,000.
+- **B.Tech Computer Science, Amrita.** GPA 8.65, class of 2028.
+- **Certificates.** Machine learning with Python (Infosys), databases and SQL (Udemy), generative AI (IBM SkillsBuild), UNIX and Linux (Infosys).
+- **Problem practice.** 50+ solved on LeetCode. HackerRank: 4 stars in Java, 3 in Python, C and SQL.
 
-## 📈 Activity Graph
+## Still 1 day
 
-<div align="center">
+- Distributed systems, properly
+- Harder algorithms, and competing with them
+- SideFlow on the Chrome Web Store
+- Whatever you’re about to email me
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=StarDeep18&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%"/>
+One of these could start today.
 
-</div>
+<p><a href="mailto:deepaksdb19@gmail.com?subject=Day%201"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/day-1-dark.svg">
+  <img src="assets/day-1-light.svg" alt="Make it day 1" width="220">
+</picture></a></p>
 
----
+<br>
 
-<div align="center">
-  
-   ![snake gif](https://github.com/StarDeep18/StarDeep18/blob/output/github-contribution-grid-snake-dark.svg)
-   
- </div>
-
- ---
-
-## 🏆 Coding Profiles
-
-<div align="center">
-
-| Platform | Handle | Stats |
-|:--------:|:-------|:------|
-| ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black) | StarDeep18 | Arrays · Graphs · DP · Trees · Greedy |
-| ![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black) | StarDeep18 | ⭐⭐⭐⭐ Java · ⭐⭐⭐ Python · ⭐⭐⭐ SQL · ⭐⭐⭐ C |
-| ![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white) | StarDeep18 | Active Competitive Programmer |
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Stack | Highlights |
-|:--------|:------|:-----------|
-| [**SideFlow**](https://github.com/StarDeep18/SideFlow) | React · TypeScript · Tailwind CSS · Chrome Extension APIs · Firebase | Productivity Chrome extension that transforms WhatsApp Web into a workspace dashboard; smart sidebar categorization, real-time sync, persistent multi-session storage, and optimized React component architecture |
-| [**EcoSaur**](https://github.com/StarDeep18/EcoSaur) | React · FastAPI · AI APIs · Computer Vision · Firebase | AI-assisted food analysis platform; OCR + image processing pipelines to extract ingredient data from packaged food labels and recommend healthier homemade alternatives |
-
-</div>
-
----
-
-## 🎖️ Achievements
-
-<div align="center">
-
-| | Achievement | Details |
-|:-:|:------------|:--------|
-| 🥉 | **Kyberastra Cybersecurity Hackathon - 3rd Place** | Built an Agentic AI-based solution and secured 3rd place, winning ₹5,000 in prize money |
-| 💻 | **LeetCode 51+ Problems Solved** | Arrays · Graphs · Dynamic Programming · Trees · Greedy Algorithms |
-| ⭐ | **HackerRank Multi-Star** | 4-Star Java · 3-Star Python · 3-Star SQL · 3-Star C |
-| 🍴 | **CodeChef Active Participant** | Regular competitive programming contests |
-
-</div>
-
----
-
-## 🌱 Currently Exploring
-
-```
-🧱 System Design       → Distributed Systems, Microservices, CAP Theorem
-🤖 AI/ML Integration   → LLM APIs, Computer Vision, Agentic AI Workflows
-⚡ Advanced DSA        → Segment Trees, Graph Algorithms, DP Optimisation
-☁️  Cloud & DevOps     → Docker Compose, CI/CD Pipelines, Cloud Deployments
-🔐 Cybersecurity       → Ethical Hacking, Agentic AI Security Solutions
-```
-
----
-
-<div align="center">
-
-*"Build. Break. Learn. Repeat."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
-
-</div>
+<sub>Build. Break. Learn. Repeat.</sub>
