@@ -1,0 +1,40 @@
+name: Break a brick
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: wall
+
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'break|') || startsWith(github.event.issue.title, 'rebuild|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Knock out the brick
+        run: python3 .github/wall/wall.py play
+
+      - name: Save the wall
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md .github/wall/state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Break a brick"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Reply and close
+        run: python3 .github/wall/wall.py reply
